@@ -59,3 +59,5 @@ MIT License, same text as above (Copyright (c) 2018 Jonathan Keljo).
 Ported: the serial number of the monitor (device id × 100000 + serial), the
 consumed and produced energies of a NET channel (absolute − polarized,
 polarized), the role of the temperature unit set on the monitor.
+
+Brultech and its logo are trademarks of Brultech Research Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Brultech Research Inc..

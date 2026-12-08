@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Cover: the official logo of Brultech (with its trademark notice)
+
 ## [0.1.2] - 2026-12-03
 
 ### Security

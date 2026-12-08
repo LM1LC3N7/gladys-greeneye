@@ -172,3 +172,5 @@ widens nor narrows them.
 - The settings API of the GEM (CT types, intervals) is not used.
 - Not handled: ASCII packet formats, ECM-1220/1240 monitors, the pulse
   counters converted into volumes (they are raw counts).
+
+Brultech and its logo are trademarks of Brultech Research Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Brultech Research Inc..

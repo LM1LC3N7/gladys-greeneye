@@ -19,3 +19,5 @@ User guide: [English](docs/en.md), [français](docs/fr.md). Contributors: read
 [CLAUDE.md](CLAUDE.md) and [TODO.md](TODO.md).
 
 License: Apache-2.0 (see `LICENSE` and `THIRD_PARTY_NOTICES.md`).
+
+Brultech and its logo are trademarks of Brultech Research Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Brultech Research Inc..

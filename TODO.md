@@ -142,3 +142,4 @@ up to date at the end of every milestone.
   seconds of the last packet are the base, s13b); a fall of 1.48 kWh through
   the top in 10 s is held (the margin of the wrap, s13d). Equivalent
   survivors: E3, S2, W5, T2, X2, X9, X10, X11.
+- 2026-12-08 — Logo: permitted (Brultech, maker of the GreenEye Monitor); https://www.brultech.com/ header logo (wp-content/uploads/2017/01/cropped-logo.png, copied as is to assets/logo.png); no terms, brand or press page found on the site; holder read in the footer: © 2026 Brultech Research Inc.

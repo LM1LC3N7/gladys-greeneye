@@ -178,3 +178,5 @@ par NTP ne les élargit ni ne les resserre.
 - L’API de réglages du GEM (types de pinces, intervalles) n’est pas utilisée.
 - Non pris en charge : formats de paquets ASCII, moniteurs ECM-1220/1240,
   compteurs d’impulsions convertis en volumes (ce sont des nombres bruts).
+
+Brultech et son logo sont des marques de Brultech Research Inc.. Cette intégration est non officielle, sans lien avec Brultech Research Inc. ni approuvée par Brultech Research Inc..
