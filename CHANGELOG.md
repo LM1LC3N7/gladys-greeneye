@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of Brultech (with its trademark notice)
@@ -48,6 +50,7 @@ the notes of the version's GitHub Release.
   /data write is said, an unreadable /data pins no serial, a cleared serial
   field follows the first GEM heard again.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-greeneye/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-greeneye/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-greeneye/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-greeneye/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-greeneye/releases/tag/v0.1.1
